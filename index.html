@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12352e">
+<title>시모노세키 숙소 배리어프리 조사</title>
+<style>
+:root{--ink:#142c28;--muted:#64746f;--green:#17654e;--dark:#12352e;--line:#dce5df;--paper:#f5f7f4;--white:#fff;--orange:#a34f13}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);font-size:16px;line-height:1.5}button,input,textarea,select{font:inherit}button{cursor:pointer}button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #e6aa4a;outline-offset:3px}header{background:var(--dark);color:white;padding:24px 22px 28px}header .top{max-width:860px;margin:auto}.eyebrow{font-size:13px;letter-spacing:.09em;color:#b4d4c7;font-weight:650}h1{font-size:clamp(25px,5vw,36px);letter-spacing:-.045em;margin:9px 0 6px;line-height:1.2}header p{margin:0;color:#d1e2db;font-size:14px}.shell{max-width:860px;margin:0 auto;padding:0 16px 120px}.control{margin-top:-10px;position:sticky;top:0;z-index:10;padding:12px 0;background:var(--paper)}.tabs{display:flex;gap:6px;padding:5px;background:#e6ece7;border-radius:13px}.tab{flex:1;border:0;background:transparent;color:#51625d;border-radius:9px;padding:10px 7px;font-weight:700;font-size:14px;text-align:center}.tab.active{background:white;color:var(--dark);box-shadow:0 2px 6px #182c2220}.tab small{display:block;font-size:12px;font-weight:500;line-height:1.4}.progressbox{background:white;border:1px solid var(--line);margin-top:12px;padding:12px 14px;border-radius:12px}.progresshead{display:flex;justify-content:space-between;align-items:center;font-size:14px;gap:10px}.progresshead strong{font-size:16px}.bar{height:8px;background:#e6ece7;border-radius:10px;overflow:hidden;margin:8px 0}.bar span{display:block;background:var(--green);height:100%;transition:width .2s}.controlsrow{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}.filter{display:flex;align-items:center;gap:5px;font-size:14px;color:var(--ink)}input[type=checkbox]{accent-color:var(--green);width:19px;height:19px}.notice{background:#eaf2ed;border-left:4px solid var(--green);border-radius:6px 12px 12px 6px;padding:12px 14px;color:#285143;margin:6px 0 16px;font-size:14px}.notice strong{display:block;font-size:16px;margin-bottom:3px}.section{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}.section summary{display:flex;justify-content:space-between;align-items:center;list-style:none;cursor:pointer;padding:15px 16px;font-weight:800;gap:8px}.section summary::-webkit-details-marker{display:none}.section summary .right{display:flex;align-items:center;gap:9px;flex-shrink:0;color:var(--muted);font-size:13px;font-weight:600}.caret{display:inline-block;width:8px;height:8px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg);margin-right:2px}.section[open] .caret{transform:rotate(225deg)}.item{padding:13px 16px 15px;border-top:1px solid #edf1ed}.item-title{font-weight:750;letter-spacing:-.02em}.required{font-size:11px;color:#a65422;background:#fbf0e4;padding:2px 6px;border-radius:4px;margin-left:6px;vertical-align:2px}.hint{font-size:13px;color:#65756e;margin:4px 0 9px;line-height:1.5}.choices{display:flex;flex-wrap:wrap;gap:6px}.choice{background:#f6f8f6;color:#36433f;border:1px solid #dce5df;min-height:44px;padding:7px 10px;border-radius:8px;line-height:1.3;font-size:14px;flex:1 1 auto;max-width:100%}.choice.selected{background:#e1efe7;border-color:#17654e;color:#0d513d;font-weight:750;box-shadow:inset 0 0 0 1px #17654e}.choice.unknown.selected{background:#eaecef;color:#3b4650;border-color:#68717c;box-shadow:inset 0 0 0 1px #68717c}.meta-toggle{border:0;background:none;padding:9px 1px 0;color:#3e665a;font-size:13px;text-decoration:underline;text-underline-offset:3px}.meta{display:grid;grid-template-columns:1fr;gap:7px;margin-top:9px}.meta[hidden]{display:none}.source{width:100%;border:1px solid var(--line);border-radius:7px;padding:9px 10px;color:var(--ink);background:white;font-size:14px}textarea{resize:vertical;border:1px solid var(--line);border-radius:8px;background:#fcfdfb;padding:10px 12px;min-height:80px;width:100%;color:var(--ink);font-size:15px}textarea::placeholder{color:#7b8781}.panel{background:white;border:1px solid var(--line);border-radius:13px;padding:16px;margin-bottom:12px}.panel h2{margin:0 0 10px;font-size:18px}.panel h3{margin:17px 0 6px;font-size:15px}.panel p{margin:6px 0;font-size:14px}.panel a{color:var(--green);font-weight:650}.question{padding:10px 0;border-top:1px solid var(--line)}.jp{font-size:15px;font-weight:600}.ko{font-size:13px;color:var(--muted);margin-top:3px}.photo{display:flex;align-items:center;gap:10px;padding:11px 0;border-top:1px solid var(--line)}.photo input{flex-shrink:0}.photo:has(input:checked) span{text-decoration:line-through;color:var(--muted)}.field{display:block;margin-bottom:13px;font-weight:650;font-size:14px}.field textarea{display:block;margin-top:5px}.count{font-size:12px;color:var(--muted);text-align:right}.source-links{display:flex;flex-wrap:wrap;gap:9px;font-size:13px}.empty{padding:24px 12px;text-align:center;color:var(--muted)}.footer{position:fixed;bottom:0;left:0;right:0;border-top:1px solid var(--line);background:#fff;padding:10px 16px max(10px,env(safe-area-inset-bottom));z-index:20}.footer-inner{max-width:828px;margin:auto;display:flex;gap:8px;align-items:center}.footer button,.primary,.secondary{padding:12px 13px;border-radius:9px;font-weight:700;font-size:14px;min-height:44px}.primary{border:1px solid var(--green);background:var(--green);color:white}.secondary{border:1px solid var(--line);background:white;color:var(--ink)}.footer .primary{flex:1}.footer .secondary{flex:1}.save{font-size:12px;color:var(--muted);white-space:nowrap}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.danger{color:#a33631}.subtle{font-size:13px;color:var(--muted)}@media(min-width:680px){.meta{grid-template-columns:1fr 2fr}.choice{flex:0 1 auto;min-width:92px}.shell{padding-left:24px;padding-right:24px}.control{padding-top:14px}.section summary{padding:16px 20px}.item{padding:14px 20px}}
+.section .jp-note{margin:9px 0 0;background:#f0f5f1;border:1px solid #dce8df;border-radius:8px;overflow:hidden}.section .jp-note>summary{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:9px 11px;min-height:40px;color:#285d49;font-size:13px;font-weight:650;list-style:none}.section .jp-note>summary::-webkit-details-marker{display:none}.section .jp-note>summary::after{content:"";width:7px;height:7px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg);flex-shrink:0;margin-right:2px}.section .jp-note[open]>summary::after{transform:rotate(225deg)}.jp-note .note-body{padding:0 11px 10px}.jp-note .question{padding:9px 0 4px;border-top:1px solid #dce8df}.jp-note .jp{font-size:15px;line-height:1.65}.jp-note .ko{font-size:13px;line-height:1.5}
+</style>
+</head>
+<body>
+<header><div class="top"><div class="eyebrow">26 기타규슈 연수 · 현장 조사</div><h1>시모노세키 숙소<br>배리어프리 조사</h1><p>下関駅西ワシントンホテルプラザ</p></div></header>
+<main class="shell">
+<div class="control"><nav class="tabs" aria-label="조사 구분">
+<button class="tab active" data-tab="indoor">실내 조사<small>12.21 월요일 밤</small></button>
+<button class="tab" data-tab="outdoor">야외 조사<small>12.22 화요일 아침</small></button>
+<button class="tab" data-tab="record">사진 · 정리<small>조사 기록</small></button>
+</nav><div class="progressbox" id="progressBox"><div class="progresshead"><strong id="progressTitle">실내 조사</strong><span id="progressCount"></span></div><div class="bar" role="progressbar" aria-label="조사 진행률"><span id="bar"></span></div><div class="controlsrow"><span id="requiredCount"></span><label class="filter"><input type="checkbox" id="filter"> 미완료만</label></div></div></div>
+<div id="content"></div>
+</main>
+<footer class="footer"><div class="footer-inner"><span class="save" id="saveStatus">기기 내 저장</span><button class="secondary" id="copy">결과 복사</button><button class="primary" id="download">기록 내보내기</button></div></footer>
+<script>
+const YES=['있음','일부·조건부','없음','미확인'];
+const STATE=['양호','일부 제약','제약 큼','미확인'];
+const VERIFIED=['맞음','일부 다름','다름','미확인'];
+const i=(id,title,req,hint,opts=YES)=>({id,title,req,hint,opts});
+const sections={
+indoor:[
+{title:'사전조사 검증',items:[
+i('pre_room','배리어프리룸 운영',true,'라쿠텐트래블에 배리어프리룸 기재. 직원에게 실제 운영 여부 확인.',VERIFIED),
+i('pre_wc','휠체어 대응 공용 화장실',true,'JTB에 1개소로 기재. 위치와 실제 개방 여부 확인.',VERIFIED),
+i('pre_ev','휠체어 대응 엘리베이터',true,'JTB에 1대로 기재. 설비와 사용 여부 확인.',VERIFIED),
+i('pre_loan','휠체어 대여',true,'라쿠텐트래블에 대여 가능으로 기재.',VERIFIED),
+i('pre_braille','점자 안내·청각 지원',false,'JTB에 관내 점자, 필담·수어, 비상 경보등 대응 객실 기재.',VERIFIED),
+]},
+{title:'로비 · 공용시설',items:[
+i('low_counter','낮은 프런트 카운터',true,'휠체어 이용자와 눈높이를 맞추거나 앉아서 체크인할 공간.'),
+i('elevator','엘리베이터 이용',true,'직접 이용 가능한지, 직원 호출이 필요한지 확인.',['자유 이용','직원 호출 필요','없음','미확인']),
+i('ev_controls','엘리베이터 조작 설비',false,'낮은 버튼·손잡이·거울·문 열림 버튼 등.'),
+i('hallway','복도 및 공용 이동 동선',true,'계단, 단차, 장애물, 카펫, 공간 협소 등 위치를 메모.',STATE),
+i('seating','로비 휴식 공간',false,'의자·소파 및 접근 공간.'),
+i('amenity','어메니티 코너',false,'물품 위치와 구성이 앉은 자세에서 접근하기 쉬워 보이는지 관찰.',STATE),
+]},
+{title:'장애인 공용 화장실',items:[
+i('toilet','공용 다목적 화장실',true,'잠겨 있거나 사용 불가한 경우 별도 기록.',['있음','있음·사용제한','없음','미확인']),
+i('toilet_path','화장실 위치 및 접근 동선',true,'층수와 프런트 기준 위치를 메모. 단차 없는 동선인지 관찰.',STATE),
+i('toilet_door','화장실 출입문 형식',false,'문 개폐 시 장애물 또는 조작 어려움이 있는지 메모.',['자동문','미닫이','여닫이','기타','미확인']),
+i('toilet_layout','화장실 내부 구조',false,'회전 공간을 수치로 판단하지 않고 설비 배치·장애물만 기록.',STATE),
+i('toilet_rails','변기 손잡이',true,'설치 방향·형태를 사진 및 메모로 기록.',['고정형','가동형','둘 다','없음','미확인']),
+i('toilet_alarm','비상 호출 버튼',true,'변기 주변·바닥 높이 등 위치만 기록. 작동 시험은 하지 않음.'),
+i('ostomy','오스토메이트',false,'오스토메이트 세정 설비 유무.'),
+i('wash_basin','낮은 세면대',false,'하부 공간 및 접근을 관찰.'),
+i('baby','기저귀 교환대',false,'설비 유무 확인.'),
+]},
+{title:'배정 객실 · 욕실',items:[
+i('room_type','배정받은 객실 유형',true,'일반 객실과 배리어프리룸 정보를 혼동하지 않기.',['일반 객실','배리어프리 객실','미확인']),
+i('room_threshold','객실 입구 단차',true,'높이 측정 없이 문턱 유무 기록.',['단차 없음','단차 있음','미확인']),
+i('room_door','객실 출입문',false,'형식과 문 앞 장애물·통행 공간을 메모.',['자동문','미닫이','여닫이','기타','미확인']),
+i('bed_space','침대 주변 공간',true,'가구 배치·통행 장애물 관찰. 휠체어 접근 가능 판정 아님.',STATE),
+i('bed_height','침대 높이 관찰',false,'수치 없이 사진 기록. 높이 특이사항을 메모.',['사진 기록','메모만 기록','미확인']),
+i('bath_threshold','욕실 입구 단차',true,'턱이 있는지와 접근 제약을 기록.',['단차 없음','단차 있음','미확인']),
+i('bath_type','욕실 형태',true,'변기·세면대·욕조의 배치 확인.',['유닛배스','독립형','샤워실','기타','미확인']),
+i('bath_rails','욕실 내 손잡이',true,'변기·욕조·샤워부 위치에 따라 메모.'),
+i('bathtub','욕조·샤워 진입',false,'턱 또는 높은 욕조 벽과 손잡이·샤워기 위치 관찰.',['단차 없음','턱 있음','욕조 높이 제약','미확인']),
+i('switches','객실 스위치·전화·콘센트',false,'침대 주변이나 낮은 위치에서 접근 가능한 설비 관찰.',STATE),
+i('evac_plan','객실 비상대피 안내',true,'대피 안내도의 가독성과 접근 지원 내용을 기록.'),
+]},
+{title:'시각 · 청각장애인 접근성',items:[
+i('tactile_inside','실내 점자블록',true,'로비부터 프런트·엘리베이터까지 연결 여부.',['연속','중간 단절','일부만','없음','미확인']),
+i('braille_inside','점자 표지',true,'엘리베이터 버튼·객실 번호·안내판 등 위치별로 메모.'),
+i('voice_ev','엘리베이터 음성 안내',true,'층수·개폐 안내 실제 확인 여부.'),
+i('room_sign','객실 번호 식별',false,'크기·대비·촉지 문자 여부를 관찰.',STATE),
+i('signage','층별 안내·큰 글씨·대비',false,'위치·방향 정보가 쉽게 읽히는지 관찰.',STATE),
+i('hazards','시각장애인 위험요소',true,'유리문, 돌출물, 계단 끝 표시, 이동로 장애물.',['특이사항 없음','위험요소 있음','미확인']),
+i('hearing','청각장애인 지원 설비',false,'필담·수어·경보등 등 존재 여부를 문의 또는 관찰.'),
+i('alerts','비상 시 안내 방식',false,'시각·음성 경보와 직원 지원 방식. 직접 시험하지 않음.', ['음성·시각','음성만','시각만','직원 지원','미확인']),
+]},
+{title:'직원 지원 · 예약',items:[
+i('accessible_room','배리어프리룸 실제 운영',true,'객실 수 및 견학 가능 여부는 메모. 일반 객실 결과와 구분.'),
+i('room_booking','배리어프리룸 예약 방식',true,'공식 온라인 예약, 전화 또는 사전 요청 여부.',['온라인 예약','전화·직접 문의','사전 요청 필요','미확인']),
+i('wheelchair','휠체어 대여',true,'비용 및 수량, 예약 필요 여부를 메모.',['무료','유료','없음','미확인']),
+i('staff','직원 이동·안내 지원',true,'체크인부터 객실까지 지원 가능한 방식.',['요청 시','사전 연락','제한적','없음','미확인']),
+i('charge','전동휠체어 충전',false,'충전 장소와 사전 협의 여부를 확인.',['가능','요청 시 가능','불가','미확인']),
+i('dog','보조견 동반',false,'안내견 등 동반 절차, 필요한 사전 연락.',['가능','사전 연락','제한 안내','미확인']),
+i('breakfast_help','조식 이용 지원',false,'뷔페 음식 담기·좌석 안내를 직원에게 요청 가능한지.'),
+i('evac_help','장애인 투숙객 비상대피 지원',true,'호텔이 안내하는 지원 절차를 답변 그대로 기록.'),
+i('discount','장애인 할인',false,'할인 및 한국 장애인등록증 인정 여부를 메모.',['있음','조건부','없음','미확인']),
+]},
+],
+outdoor:[
+{title:'역 · 호텔 외부 연결 동선',items:[
+i('station','역 서쪽 출구 → 호텔 접근',true,'공식 안내 도보 약 2분. 실제 이동로와 소요 시간은 필요시 메모.',VERIFIED),
+i('path','보행로 상태',true,'보도 폭을 재지 않고 요철, 경사, 공사, 협소 구간 등 기록.',STATE),
+i('crossing','도로 횡단 및 연석',true,'횡단보도, 연석 단차, 차량과 보행 동선 충돌 여부.',STATE),
+i('external_tactile','옥외 점자블록',true,'JTB에는 부지 내 점자블록 기재. 역·호텔 입구 연결 여부.',['연속','중간 단절','일부만','없음','미확인']),
+i('out_signage','외부 표지와 호텔 찾기',false,'간판 식별성, 방향 안내. 야간 조명은 관찰하지 못하면 미확인.',STATE),
+]},
+{title:'호텔 진입 · 주차장',items:[
+i('entry_threshold','주출입구 단차',true,'정문 진입 턱 또는 계단 유무. 높이 수치 생략.',['단차 없음','단차 있음','미확인']),
+i('ramp','경사로',true,'경사각 측정 없이 계단 대체 동선 및 경사진 구간 기록.',['필요 없음','경사로 있음','계단만 있음','미확인']),
+i('entry_door','주출입문 형식',true,'문 개폐 방식 및 통행 장애물 메모.',['자동문','미닫이','여닫이','회전문','문 없음','미확인']),
+i('entry_width','출입구 통행 공간',false,'유효폭 수치 없이 공간 협소 또는 장애물만 기록.',STATE),
+i('parking','장애인 주차구역',true,'JTB 정보 현장 검증. 주차구역 표지와 존재 여부.'),
+i('parking_path','주차장 → 호텔 진입 동선',false,'단차·경사·차량 동선·보행로 연결 여부.',STATE),
+]},
+{title:'조식당 (시간이 있을 때)',items:[
+i('breakfast_route','조식당 접근 동선',false,'아침 06:30부터 운영. 입구 단차와 장애물 관찰.',STATE),
+i('breakfast_table','테이블 접근',false,'휠체어 접근을 방해하는 의자·하부 구조 여부.',STATE),
+i('buffet','뷔페 이용 구조',false,'음식대 높이를 재지 않고 물품 배치와 직원 지원 가능 여부 확인.',STATE),
+]},
+]
+};
+const photos={indoor:['프런트 카운터','로비·복도 동선','엘리베이터 내부·버튼','공용 화장실 위치 표지','공용 화장실 내부·설비','점자 안내·음성 안내 위치','배정 객실 전체','객실 문턱·출입문','침대 주변 공간','욕실 입구·내부','객실 비상대피 안내','배리어프리룸 (허락 시)'],outdoor:['호텔 외관','역에서 호텔까지 이동로','보행로·연석·횡단보도','주출입구·경사로','주출입문·문턱','외부 점자블록','장애인 주차장 및 동선','조식당 (선택)']};
+const questions=[['韓国の大学の活動で、バリアフリー観光について調査しています。設備について少しお伺いしてもよろしいでしょうか。また、設備の写真を撮ってもよろしいでしょうか。','한국 대학 활동으로 배리어프리 관광을 조사 중입니다. 질문과 설비 촬영을 해도 될까요?'],['バリアフリールームはありますか。どのように予約できますか。','배리어프리룸과 예약 방법은 어떻게 되나요?'],['バリアフリールームを見学させていただくことは可能でしょうか。','배리어프리룸 견학이 가능할까요?'],['車椅子の貸し出しはありますか。料金はかかりますか。','휠체어 대여가 가능한가요? 비용이 있나요?'],['車椅子対応の共用トイレはどこにありますか。','휠체어 대응 공용 화장실은 어디에 있나요?'],['視覚障害のある方が宿泊する場合、館内の案内などをお願いできますか。','시각장애인 투숙객의 관내 안내가 가능한가요?'],['非常時に障害のある宿泊客をどのようにサポートしていますか。','비상시 장애인 투숙객을 어떻게 지원하나요?'],['電動車椅子の充電や介助犬・盲導犬の同伴は可能ですか。','전동휠체어 충전 및 보조견·안내견 동반이 가능한가요?']];
+
+// Keep the original front-desk question collection; surface the appropriate
+// phrases alongside the individual survey items as collapsed reference notes.
+const itemQuestions={
+  pre_room:[['バリアフリールームはありますか。','배리어프리 객실이 있나요?']],
+  pre_wc:[questions[4]],
+  pre_ev:[['車椅子で利用できるエレベーターはありますか。','휠체어 이용이 가능한 엘리베이터가 있나요?']],
+  pre_loan:[questions[3]],
+  pre_braille:[['館内に点字案内はありますか。聴覚障害のある方にはどのような対応をしていますか。','관내 점자 안내가 있나요? 청각장애인에게는 어떤 지원을 제공하나요?']],
+  low_counter:[['車椅子に乗ったままチェックインできるカウンターはありますか。','휠체어에 탄 상태로 체크인할 수 있는 카운터가 있나요?']],
+  elevator:[['車椅子で利用できるエレベーターはどこにありますか。','휠체어 이용이 가능한 엘리베이터는 어디에 있나요?']],
+  toilet:[['車椅子対応の共用トイレはありますか。','휠체어 대응 공용 화장실이 있나요?']],
+  toilet_path:[questions[4]],
+  room_type:[['今回の部屋は一般客室ですか、それともバリアフリールームですか。','이번 객실은 일반 객실인가요, 배리어프리 객실인가요?']],
+  hearing:[['聴覚障害のある方が宿泊する場合、筆談や手話での対応、非常用の警報ランプなどはありますか。','청각장애인 투숙객을 위한 필담·수어 대응 또는 비상 경보등 등이 있나요?']],
+  alerts:[['非常時には、音声やランプなど、どのような方法で宿泊客にお知らせしますか。','비상시 음성이나 경보등 등 어떤 방법으로 투숙객에게 알리나요?']],
+  accessible_room:[['バリアフリールームは何室ありますか。','배리어프리 객실은 몇 개 있나요?'],questions[2]],
+  room_booking:[['バリアフリールームはどのように予約できますか。事前に電話で連絡する必要はありますか。','배리어프리룸은 어떻게 예약하나요? 사전 전화 연락이 필요한가요?']],
+  wheelchair:[questions[3]],
+  staff:[questions[5],['車椅子を利用する宿泊客に、客室までの案内をお願いできますか。','휠체어 이용 투숙객의 객실까지 안내를 부탁할 수 있나요?']],
+  charge:[['電動車椅子の充電は可能ですか。充電できる場所はありますか。','전동휠체어를 충전할 수 있나요? 충전할 장소가 있나요?']],
+  dog:[['盲導犬や介助犬などの身体障害者補助犬を同伴して宿泊できますか。','안내견이나 지체장애인 보조견 등 장애인 보조견과 함께 숙박할 수 있나요?']],
+  breakfast_help:[['朝食の際、料理を取ったり、席まで案内したりするサポートをお願いできますか。','조식 시 음식을 담거나 좌석까지 안내하는 지원을 부탁할 수 있나요?']],
+  evac_help:[questions[6]],
+  discount:[['障害者割引はありますか。韓国の障害者手帳でも適用されますか。','장애인 할인이 있나요? 한국 장애인등록증에도 적용되나요?']],
+  ramp:[['車椅子で段差なく入れる入口はありますか。','휠체어로 단차 없이 진입할 수 있는 입구가 있나요?']],
+  parking:[['障害者用の駐車スペースはありますか。','장애인 전용 주차 공간이 있나요?']]
+};
+function buildQuestionNote(item){const ps=itemQuestions[item.id];if(!ps)return null;const details=el('details','jp-note');details.append(el('summary','','비고 · 일본어 문의'));const body=el('div','note-body');for(const [jp,ko] of ps){const q=el('div','question');const original=el('div','jp',jp);original.lang='ja';q.append(original,el('div','ko',ko));body.append(q)}details.append(body);return details}
+
+const KEY='shimonoseki-access-20261221-v1';let state={answers:{},photos:{},summary:{},tab:'indoor'},showIncomplete=false;try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved)state={...state,...saved}}catch(e){}let tab=['indoor','outdoor','record'].includes(state.tab)?state.tab:'indoor';const openSections=new Set();
+const $=id=>document.getElementById(id);
+const el=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));$('saveStatus').textContent='기기 내 자동 저장'}catch(e){$('saveStatus').textContent='저장 실패: 내보내기 필요'}}
+function all(t){return sections[t].flatMap(s=>s.items)}
+function stats(items){return {done:items.filter(x=>state.answers[x.id]?.value).length,total:items.length,req:items.filter(x=>x.req).length,reqDone:items.filter(x=>x.req&&state.answers[x.id]?.value).length,unknown:items.filter(x=>state.answers[x.id]?.value==='미확인').length}}
+function update(){const items=tab==='record'?[...all('indoor'),...all('outdoor')]:all(tab);const t=stats(items);$('progressTitle').textContent=tab==='record'?'전체 조사':tab==='indoor'?'실내 조사':'야외·아침 조사';$('progressCount').textContent=t.done+' / '+t.total+' 기록';$('bar').style.width=(100*t.done/t.total)+'%';$('bar').parentElement.setAttribute('aria-valuenow',String(Math.round(100*t.done/t.total)));$('requiredCount').textContent='필수 '+t.reqDone+'/'+t.req+' · 미확인 '+t.unknown+'건';document.querySelectorAll('[data-count]').forEach(x=>{const s=sections[tab]?.[+x.dataset.count];if(s){const v=stats(s.items);x.textContent=v.done+'/'+v.total}});document.querySelectorAll('.tab').forEach(x=>{x.classList.toggle('active',x.dataset.tab===tab);x.setAttribute('aria-pressed',String(x.dataset.tab===tab))});$('filter').parentElement.hidden=tab==='record'}
+function setAnswer(id,field,value){state.answers[id]??={};state.answers[id][field]=value;save();update()}
+function buildItem(item){const a=state.answers[item.id]||{};const row=el('div','item');const title=el('div','item-title',item.title);if(item.req)title.append(el('span','required','필수'));row.append(title,el('div','hint',item.hint));const opts=el('div','choices');opts.setAttribute('role','group');opts.setAttribute('aria-label',item.title);for(const opt of item.opts){const btn=el('button','choice'+(opt==='미확인'?' unknown':'')+(a.value===opt?' selected':''),opt);btn.type='button';btn.setAttribute('aria-pressed',String(a.value===opt));btn.onclick=()=>{const next=state.answers[item.id]?.value===opt?'':opt;setAnswer(item.id,'value',next);for(const b of opts.children){b.classList.toggle('selected',b.textContent===next);b.setAttribute('aria-pressed',String(b.textContent===next))}if(showIncomplete&&next)row.remove()};opts.append(btn)}row.append(opts);const qnote=buildQuestionNote(item);if(qnote)row.append(qnote);
+const toggle=el('button','meta-toggle',a.source||a.note?'출처 · 메모 수정':'출처 · 메모 추가');toggle.type='button';const meta=el('div','meta');meta.hidden=!(a.source||a.note);toggle.setAttribute('aria-expanded',String(!meta.hidden));toggle.onclick=()=>{meta.hidden=!meta.hidden;toggle.setAttribute('aria-expanded',String(!meta.hidden))};const sel=el('select','source');sel.setAttribute('aria-label',item.title+' 확인 출처');for(const v of ['','직접 관찰','직원 답변','온라인 정보','복수 출처']){const o=el('option','',v||'확인 출처 선택');o.value=v;sel.append(o)}sel.value=a.source||'';sel.onchange=()=>setAnswer(item.id,'source',sel.value);const note=el('textarea');note.placeholder='위치, 제약, 직원 답변, 사진 번호 등';note.setAttribute('aria-label',item.title+' 메모');note.value=a.note||'';note.oninput=()=>setAnswer(item.id,'note',note.value);meta.append(sel,note);row.append(toggle,meta);return row}
+function panel(title){const p=el('section','panel');p.append(el('h2','',title));return p}
+function render(){const box=$('content');box.replaceChildren();if(tab==='record'){renderRecord(box);update();return}const n=el('aside','notice');n.append(el('strong','',tab==='indoor'?'오늘 밤 · 실내 먼저':'내일 아침 · 비가 그친 뒤'),el('div','',tab==='indoor'?'프런트 문의 → 공용시설 → 배정 객실. 수치 측정 대신 관찰 사실을 기록하세요.':'안전한 날씨와 출발 시간에 맞춰 역·호텔 진입 동선을 확인하세요. 시간이 부족하면 필수 항목부터.'));box.append(n);
+for(const [index,s] of sections[tab].entries()){const key=tab+index;const visible=s.items.filter(x=>!showIncomplete||!state.answers[x.id]?.value);if(!visible.length)continue;const d=el('details','section');d.open=openSections.has(key)||index===0&&!openSections.has(tab+'closed0');const sum=el('summary');sum.append(el('span','',s.title));const right=el('span','right');const count=el('span');count.dataset.count=index;right.append(count,el('span','caret'));sum.append(right);d.append(sum);d.addEventListener('toggle',()=>{if(d.open)openSections.add(key);else {openSections.delete(key);if(index===0)openSections.add(tab+'closed0')}});for(const item of visible)d.append(buildItem(item));box.append(d)}
+if(showIncomplete&&all(tab).every(x=>state.answers[x.id]?.value))box.append(el('div','empty','모든 항목에 결과가 기록되었습니다.'));
+if(tab==='indoor'){const p=panel('프런트 문의 일본어');for(const [jp,ko] of questions){const q=el('div','question');q.append(el('div','jp',jp),el('div','ko',ko));p.append(q)}box.append(p)}
+const p=panel('사전조사 출처');p.append(el('p','subtle','온라인에 기재된 정보는 현장 확인 전까지 확정된 조사 결과로 간주하지 않습니다.'));const links=el('div','source-links');for(const [label,url] of [['호텔 공식 홈페이지','https://www.washingtonhotel.co.jp/whp/shimonoseki/'],['라쿠텐트래블','https://travel.rakuten.co.jp/HOTEL/1024/1024_std.html'],['JTB','https://www.jtb.co.jp/kokunai-hotel/htl/7242024/']]){const a=el('a','',label);a.href=url;a.target='_blank';a.rel='noopener';links.append(a)}p.append(links);box.append(p);update()}
+function renderRecord(box){const n=el('aside','notice');n.append(el('strong','','기록 및 사진 체크'),el('div','','사진은 휴대폰 카메라로 촬영한 뒤 아래에 표시하세요. 사진 파일 자체는 사이트에 저장하지 않습니다.'));box.append(n);
+for(const t of ['indoor','outdoor']){const p=panel(t==='indoor'?'실내 촬영 목록':'야외·아침 촬영 목록');for(const [k,label] of photos[t].entries()){const id=t+'-'+k;const l=el('label','photo');const cb=el('input');cb.type='checkbox';cb.checked=!!state.photos[id];cb.onchange=()=>{state.photos[id]=cb.checked;save()};l.append(cb,el('span','',label));p.append(l)}box.append(p)}
+const p=panel('조사 요약');for(const [id,label,placeholder] of [['line','가이드북 한 줄 요약','확인한 핵심 사실 (40자 이내)'],['tips','이용 팁','이동·예약·직원 지원에 관한 팁'],['caution','주의사항','단차, 사용 제약, 확인하지 못한 사항'],['extra','추가 메모','직원 답변·미확인 사항·사진 번호']]){const l=el('label','field',label);const ta=el('textarea');if(id==='line')ta.maxLength=40;ta.placeholder=placeholder;ta.value=state.summary[id]||'';ta.oninput=()=>{state.summary[id]=ta.value;save();if(id==='line')cnt.textContent=ta.value.length+'/40'};l.append(ta);const cnt=el('div','count',ta.value.length+'/40');if(id==='line')l.append(cnt);p.append(l)}p.append(el('p','subtle','단독 현장 관찰조사이므로 법적 기준 충족 여부와 장애인 당사자의 실제 이용 가능 여부는 판정하지 않습니다.'));box.append(p);const backup=panel('기록 관리');backup.append(el('p','','입력 내용은 이 브라우저에만 자동 저장됩니다. 기기를 변경하거나 브라우저 기록을 지우기 전에 내보내기를 사용하세요.'));const reset=el('button','secondary danger','모든 기록 초기화');reset.onclick=()=>{if(confirm('모든 조사 답변과 메모를 삭제할까요?')){state={answers:{},photos:{},summary:{},tab:'record'};save();render()}};backup.append(reset);box.append(backup)}
+function report(){const lines=['시모노세키역 서 워싱턴 호텔 플라자 배리어프리 조사','12.21 실내 / 12.22 야외·아침','장비 없는 단독 관찰조사 (수치 및 기준 판정 생략)'];for(const t of ['indoor','outdoor']){lines.push('','=== '+(t==='indoor'?'실내 조사':'야외·아침 조사')+' ===');for(const s of sections[t]){lines.push('',s.title);for(const x of s.items){const a=state.answers[x.id]||{};lines.push('- '+x.title+(x.req?' [필수]':'')+': '+(a.value||'미기록')+(a.source?' ('+a.source+')':''));if(a.note)lines.push('  메모: '+a.note)}}lines.push('촬영 목록');for(const [k,label] of photos[t].entries())lines.push((state.photos[t+'-'+k]?'[촬영] ':'[미기록] ')+label)}lines.push('','=== 요약 ===','한 줄 요약: '+(state.summary.line||''),'이용 팁: '+(state.summary.tips||''),'주의사항: '+(state.summary.caution||''),'추가 메모: '+(state.summary.extra||''));return lines.join('\n')}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;state.tab=tab;save();render();window.scrollTo({top:0,behavior:'instant'})});
+$('filter').onchange=()=>{showIncomplete=$('filter').checked;render()};
+$('download').onclick=()=>{const url=URL.createObjectURL(new Blob(['\ufeff'+report()],{type:'text/plain;charset=utf-8'}));const a=el('a');a.href=url;a.download='시모노세키_배리어프리조사_261221.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(report());$('copy').textContent='복사 완료';setTimeout(()=>$('copy').textContent='결과 복사',1700)}catch(e){const field=el('textarea');field.value=report();document.body.append(field);field.select();try{document.execCommand('copy');$('copy').textContent='복사 완료'}catch(e){alert('복사할 수 없습니다. 기록 내보내기를 사용해주세요.')}field.remove();setTimeout(()=>$('copy').textContent='결과 복사',1700)}};
+render();
+</script>
+</body>
+</html>
